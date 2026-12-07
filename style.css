@@ -467,3 +467,15 @@ body {
   .link-card { padding: 16px 18px; gap: 14px; }
   .link-title { font-size: 1rem; }
 }
+
+/* ---- Títulos de seção (07/12) ---- */
+.section-label {
+  margin: 14px 0 -4px;
+  font-family: var(--font-label);
+  font-size: 11px;
+  letter-spacing: .18em;
+  text-transform: uppercase;
+  color: #f3e7d3;
+  text-align: center;
+  text-shadow: 0 1px 6px rgba(0,0,0,.55);
+}
